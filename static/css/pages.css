@@ -17,3 +17,4 @@ time { color: #5b6478; font-size: .9rem; }
 .error { text-align: center; }
 .error h1 { margin: 0; font-size: 7rem; color: var(--red); }
 .error .button { background: var(--ink); color: #fff; }
+.cards li.expensive { border: 3px solid #d99a00; background: #fff8e1; }

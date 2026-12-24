@@ -3,7 +3,7 @@
 Навчальний проєкт на Django (не є офіційним сайтом компанії).
 
 Додатки: `main` (головна, про компанію, контакти) та `company` (новини, керівництво).
-FBV: `home`, `about`, `news_list`, `news_extra`. CBV: `ContactsView` (get), `ManagementView` (dispatch, get).
+FBV: `home`, `about`, `news_list`, `catalog`, `news_extra`. CBV: `ContactsView` (get), `ManagementView` (dispatch, get).
 
 ## Запуск
     pip install -r requirements.txt
@@ -12,6 +12,7 @@ FBV: `home`, `about`, `news_list`, `news_extra`. CBV: `ContactsView` (get), `Man
 ## Скріншоти
 ![home](screenshots/home.png)
 ![news](screenshots/news.png)
+![catalog](screenshots/catalog.png)
 ![404](screenshots/404.png)
 ![news 404](screenshots/news_404.png)
 ![management](screenshots/management.png)
