@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Новина{% endblock %}
+{% block content %}
+<article>
+  <time>{{ item.date }}</time>
+  <h1>{{ item.title }}</h1>
+  <p>{{ item.text }}</p>
+</article>
+<p><a href="{% url 'news' %}">Усі новини</a></p>
+{% endblock %}

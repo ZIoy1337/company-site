@@ -1,0 +1,18 @@
+# Сайт про компанію «Нова пошта»
+
+Навчальний проєкт на Django (не є офіційним сайтом компанії).
+
+Додатки: `main` (головна, про компанію, контакти) та `company` (новини, керівництво).
+FBV: `home`, `about`, `news_list`, `news_detail`. CBV: `ContactsView` (get), `ManagementView` (dispatch, get).
+
+## Запуск
+    pip install -r requirements.txt
+    python manage.py runserver
+
+## Скріншоти
+![home](screenshots/home.png)
+![news](screenshots/news.png)
+![news_detail](screenshots/news_detail.png)
+![management](screenshots/management.png)
+![about](screenshots/about.png)
+![contacts](screenshots/contacts.png)
