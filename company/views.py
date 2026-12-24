@@ -10,11 +10,8 @@ def news_list(request):
     return render(request, "company/news.html", {"news": NEWS})
 
 
-def news_detail(request, news_id):
-    for item in NEWS:
-        if item["id"] == news_id:
-            return render(request, "company/news_detail.html", {"item": item})
-    raise Http404("Новину не знайдено")
+def news_extra(request, extra):
+    raise Http404("Сторінку в розділі Новини не знайдено")
 
 
 # CBV з методами dispatch і get

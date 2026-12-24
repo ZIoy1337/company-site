@@ -4,7 +4,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Налаштування лише для локального запуску (навчальний проєкт)
 SECRET_KEY = "dev-only-key-not-for-production"
-DEBUG = True
+DEBUG = False  # щоб працювала власна сторінка 404
 ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
 
 INSTALLED_APPS = ["django.contrib.staticfiles", "main", "company"]

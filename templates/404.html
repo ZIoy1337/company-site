@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Помилка 404{% endblock %}
+{% block content %}
+<section class="error">
+  <h1>404</h1>
+  <p>{{ message }}</p>
+  <a class="button" href="{% url 'home' %}">На головну</a>
+</section>
+{% endblock %}

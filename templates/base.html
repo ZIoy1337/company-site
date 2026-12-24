@@ -13,7 +13,7 @@
     <nav>
       {% with page=request.resolver_match.url_name %}
       <a href="{% url 'home' %}" {% if page == 'home' %}aria-current="page"{% endif %}>Головна</a>
-      <a href="{% url 'news' %}" {% if page == 'news' or page == 'news_detail' %}aria-current="page"{% endif %}>Новини</a>
+      <a href="{% url 'news' %}" {% if page == 'news' %}aria-current="page"{% endif %}>Новини</a>
       <a href="{% url 'management' %}" {% if page == 'management' %}aria-current="page"{% endif %}>Керівництво</a>
       <a href="{% url 'about' %}" {% if page == 'about' %}aria-current="page"{% endif %}>Про компанію</a>
       <a href="{% url 'contacts' %}" {% if page == 'contacts' %}aria-current="page"{% endif %}>Контакти</a>

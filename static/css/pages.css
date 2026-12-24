@@ -14,3 +14,6 @@ time { color: #5b6478; font-size: .9rem; }
 .timeline { list-style: none; padding-left: 20px; border-left: 3px solid var(--red); }
 .timeline li { margin-bottom: 14px; }
 .timeline b { margin-right: 10px; }
+.error { text-align: center; }
+.error h1 { margin: 0; font-size: 7rem; color: var(--red); }
+.error .button { background: var(--ink); color: #fff; }
