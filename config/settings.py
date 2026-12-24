@@ -19,3 +19,17 @@ TEMPLATES = [{
 LANGUAGE_CODE = "uk"
 STATIC_URL = "static/"
 STATICFILES_DIRS = [BASE_DIR / "static"]
+
+# SQL Server (Windows-автентифікація)
+DATABASES = {
+    "default": {
+        "ENGINE": "mssql",
+        "NAME": "company_site",
+        "HOST": r"localhost\SQLEXPRESS",  # для LocalDB: r"(localdb)\MSSQLLocalDB"
+        "OPTIONS": {
+            "driver": "ODBC Driver 17 for SQL Server",
+            "extra_params": "Trusted_Connection=yes;TrustServerCertificate=yes",
+        },
+    }
+}
+DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
