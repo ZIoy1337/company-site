@@ -5,6 +5,8 @@
 Додатки: `main` (головна, про компанію, контакти) та `company` (новини, керівництво).
 FBV: `home`, `about`, `news_list`, `catalog`, `news_extra`. CBV: `ContactsView` (get), `ManagementView` (dispatch, get).
 
+Каталог: клас `Product` у `company/views.py`, картка товару в часткому шаблоні `includes/product_card.html`, зображення в `static/img`.
+
 ## Запуск
     pip install -r requirements.txt
     python manage.py runserver

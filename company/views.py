@@ -3,7 +3,18 @@ from django.shortcuts import render
 from django.views import View
 
 from .data import MANAGERS, NEWS
-from .products import Product
+
+
+class Product:
+    def __init__(self, name, price, discount, category, image):
+        self.name = name
+        self.price = price
+        self.discount = discount
+        self.category = category
+        self.image = image  # шлях у папці static
+
+    def final_price(self):
+        return round(self.price * (100 - self.discount) / 100)
 
 
 # FBV
@@ -17,11 +28,12 @@ def news_extra(request, extra):
 
 def catalog(request):
     products = [
-        Product("Смартфон", 12999, 10, "Гаджети"),
-        Product("Навушники", 2499, 0, "Аксесуари"),
-        Product("Механічна клавіатура", 3200, 15, "Периферія"),
-        Product("Монітор", 7800, 5, "Периферія"),
-        Product("Павербанк", 1200, 0, "Аксесуари"),
+        Product("Смартфон", 12999, 10, "Гаджети", "img/smartphone.svg"),
+        Product("Навушники", 2499, 0, "Аксесуари", "img/headphones.svg"),
+        Product("Механічна клавіатура", 3200, 15, "Периферія", "img/keyboard.svg"),
+        Product("Монітор", 7800, 5, "Периферія", "img/monitor.svg"),
+        Product("Павербанк", 1200, 0, "Аксесуари", "img/powerbank.svg"),
+        Product("Бездротова миша", 899, 20, "Периферія", "img/mouse.svg"),
     ]
     return render(request, "company/catalog.html", {"products": products})
 

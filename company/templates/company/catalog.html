@@ -6,13 +6,7 @@
 {% if products %}
 <ul class="cards">
   {% for product in products %}
-  <li {% if product.price > 5000 %}class="expensive"{% endif %}>
-    <h3>{{ product.name }}</h3>
-    <p>Категорія: {{ product.category }}</p>
-    <p>Початкова ціна: {{ product.price }} грн</p>
-    {% if product.discount > 0 %}<p>Знижка: {{ product.discount }}%</p>{% endif %}
-    <p><b>Кінцева ціна: {{ product.final_price }} грн</b></p>
-  </li>
+  {% include "company/includes/product_card.html" %}
   {% endfor %}
 </ul>
 {% else %}
